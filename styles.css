@@ -1,0 +1,213 @@
+/* Custom Colors */
+:root {
+    --purple: #9333ea;
+    --purple-light: #f3e8ff;
+    --pink: #ec4899;
+    --pink-light: #fce7f3;
+    --green: #16a34a;
+    --green-light: #dcfce7;
+    --yellow: #eab308;
+    --yellow-light: #fef3c7;
+}
+/* Gradient Background */
+/* --- Gradient Background (Dynamic Color, Fixed Frame) --- */
+.gradient-bg {
+    min-height: 100vh;               /* Chiều cao full màn hình */
+    background-attachment: fixed;    /* Nền cố định khi cuộn */
+    background-size: cover;          /* Phủ toàn màn hình */
+    background-image: linear-gradient(
+            135deg,
+            var(--purple) 0%,
+            var(--pink) 25%,
+            var(--green) 50%,
+            var(--yellow) 75%,
+            var(--purple) 100%
+    );
+    /* Không animation */
+}
+
+/* Header Styles */
+.header {
+    z-index: 1000;
+    padding: 1.5rem 0;
+}
+
+.navbar-brand {
+    font-size: 1.25rem;
+}
+
+.navbar-dark .navbar-nav .nav-link {
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.navbar-dark .navbar-nav .nav-link:hover {
+    color: #fff;
+}
+
+/* Icon Circles */
+.icon-circle {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+}
+
+.icon-circle-sm {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.25rem;
+}
+
+/* Color Utilities */
+.bg-purple-light {
+    background-color: var(--purple-light);
+}
+
+.text-purple {
+    color: var(--purple);
+}
+
+.bg-pink-light {
+    background-color: var(--pink-light);
+}
+
+.text-pink {
+    color: var(--pink);
+}
+
+.bg-green-light {
+    background-color: var(--green-light);
+}
+
+.text-green {
+    color: var(--green);
+}
+
+.bg-yellow-light {
+    background-color: var(--yellow-light);
+}
+
+.text-yellow {
+    color: var(--yellow);
+}
+
+/* Button Styles */
+.btn-pink {
+    background-color: var(--pink);
+    color: #fff;
+    border: none;
+}
+
+.btn-pink:hover {
+    background-color: #db2777;
+    color: #fff;
+}
+
+.btn-purple {
+    background-color: var(--purple);
+    color: #fff;
+    border: none;
+}
+
+.btn-purple:hover {
+    background-color: #7e22ce;
+    color: #fff;
+}
+
+/* Project Cards */
+/* Custom Card Shadows for "Beauty" */
+.features .text-center,
+.reasons .d-flex > div {
+    /* Đảm bảo nền thẻ là trắng nếu chúng 'nổi' lên */
+    background-color: #fff;
+    padding: 1.5rem; /* Căn chỉnh lại padding nếu cần */
+    border-radius: 0.5rem; /* Bo góc nhẹ */
+
+    /* Bóng đổ tinh tế */
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1),
+    0 2px 4px -2px rgba(0, 0, 0, 0.06);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hiệu ứng khi di chuột để tăng sự tương tác */
+.features .text-center:hover,
+.reasons .d-flex > div:hover {
+    transform: translateY(-3px);
+    /* Bóng đổ lớn hơn khi hover */
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1),
+    0 4px 6px -4px rgba(0, 0, 0, 0.05);
+}
+
+/* Thẻ icon-circle-sm trong phần solutions cũng nên 'nổi' */
+.solutions .d-flex {
+    background-color: #fff;
+    padding: 1rem;
+    border-radius: 0.5rem;
+    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06);
+    transition: transform 0.3s ease;
+}
+
+.solutions .d-flex:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 10px 0 rgba(0, 0, 0, 0.1), 0 2px 5px 0 rgba(0, 0, 0, 0.06);
+}
+/* Progress Circles */
+.progress-circle {
+    transition: stroke-dashoffset 2s ease-in-out;
+}
+
+/* Footer */
+.footer .form-control.bg-secondary {
+    background-color: rgba(255, 255, 255, 0.1) !important;
+    color: #fff !important;
+}
+
+.footer .form-control.bg-secondary::placeholder {
+    color: rgba(255, 255, 255, 0.5);
+}
+
+/* Animations */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.animate-in {
+    animation: fadeInUp 0.6s ease-out forwards;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .hero .display-3 {
+        font-size: 2rem;
+    }
+
+    .project-image {
+        height: 250px;
+    }
+}
+
+/* Smooth scroll */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Image aspect ratios */
+.img-fluid {
+    width: 100%;
+}
+

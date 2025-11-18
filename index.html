@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sandbox - We bring solutions to make life easier</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+
+<header class="header position-absolute w-100 top-0 start-0">
+  <nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">Sandbox</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav gap-3">
+          <li class="nav-item">
+            <a class="nav-link" href="#products">Products</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#customers">Customers</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<section class="hero gradient-bg text-white text-center py-5">
+  <div class="container" style="padding-top: 150px; padding-bottom: 100px;">
+    <div class="row justify-content-center">
+      <div class="col-lg-8">
+        <h1 class="display-3 fw-bold mb-4">Chúng tôi mang đến những giải pháp giúp cuộc sống dễ dàng hơn</h1>
+        <p class="lead mb-4">Chúng tôi là một công ty sáng tạo tập trung vào mối quan hệ lâu dài với khách hàng.</p>
+
+        <!-- Nút mở đăng nhập -->
+        <button class="btn btn-light btn-lg rounded-pill px-5" data-bs-toggle="modal" data-bs-target="#loginModal">
+          Bắt đầu
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- Modal Đăng Nhập -->
+<div class="modal fade" id="loginModal" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content p-3">
+      <div class="modal-header">
+        <h5 class="modal-title">Đăng nhập</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body">
+        <form id="loginForm">
+          <input type="text" id="username" placeholder="Tên đăng nhập" class="form-control mb-3">
+          <input type="password" id="password" placeholder="Mật khẩu" class="form-control mb-3">
+          <button type="submit" class="btn btn-primary w-100">Đăng nhập</button>
+        </form>
+
+        <p id="loginResult" class="text-center mt-3"></p>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+<section class="features bg-light py-5">
+  <div class="container py-5">
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-3">
+        <div class="text-center">
+          <div class="icon-circle bg-purple-light text-purple mx-auto mb-3">
+            <i class="bi bi-shield-check"></i>
+          </div>
+          <h5 class="fw-semibold mb-3">Secured Transactions</h5>
+          <p class="text-muted small">Nulla vitae elit libero, a pharetra augue. Donec id elit non mi
+            porta gravida at eget metus cras justo.</p>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-3">
+        <div class="text-center">
+          <div class="icon-circle bg-purple-light text-purple mx-auto mb-3">
+            <i class="bi bi-graph-up-arrow"></i>
+          </div>
+          <h5 class="fw-semibold mb-3">Bills Payments</h5>
+          <p class="text-muted small">Nulla vitae elit libero, a pharetra augue. Donec id elit non mi
+            porta gravida at eget metus cras justo.</p>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-3">
+        <div class="text-center">
+          <div class="icon-circle bg-purple-light text-purple mx-auto mb-3">
+            <i class="bi bi-wallet2"></i>
+          </div>
+          <h5 class="fw-semibold mb-3">Wallet Linking</h5>
+          <p class="text-muted small">Nulla vitae elit libero, a pharetra augue. Donec id elit non mi
+            porta gravida at eget metus cras justo.</p>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-3">
+        <div class="text-center">
+          <div class="icon-circle bg-purple-light text-purple mx-auto mb-3">
+            <i class="bi bi-award"></i>
+          </div>
+          <h5 class="fw-semibold mb-3">Transaction Transparency</h5>
+          <p class="text-muted small">Nulla vitae elit libero, a pharetra augue. Donec id elit non mi
+            porta gravida at eget metus cras justo.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="reasons py-5">
+  <div class="container py-5">
+    <h2 class="text-center fw-bold mb-5">Here are a few reasons why our customers choose Sandbox</h2>
+
+    <div class="row g-4 mb-5">
+      <div class="col-lg-4">
+        <div class="d-flex align-items-start gap-3">
+          <div class="icon-circle bg-pink-light text-pink flex-shrink-0">
+            <i class="bi bi-lightbulb"></i>
+          </div>
+          <div>
+            <h5 class="fw-semibold mb-2">Creativity</h5>
+            <p class="text-muted small">Curabitur blandit tempus porttitor. Sed posuere consectetur est
+              at lobortis.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-4">
+        <div class="d-flex align-items-start gap-3">
+          <div class="icon-circle bg-purple-light text-purple flex-shrink-0">
+            <i class="bi bi-person-check"></i>
+          </div>
+          <div>
+            <h5 class="fw-semibold mb-2">Best Support</h5>
+            <p class="text-muted small">Curabitur blandit tempus porttitor. Sed posuere consectetur est
+              at lobortis.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-4">
+        <div class="d-flex align-items-start gap-3">
+          <div class="icon-circle bg-green-light text-green flex-shrink-0">
+            <i class="bi bi-headset"></i>
+          </div>
+          <div>
+            <h5 class="fw-semibold mb-2">Support Team</h5>
+            <p class="text-muted small">Curabitur blandit tempus porttitor. Sed posuere consectetur est
+              at lobortis.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="collect-ideas py-5">
+  <div class="container py-5">
+    <div class="row g-5 align-items-center">
+      <div class="col-lg-6">
+        <img src="1.jpg" alt="Office team meeting" class="img-fluid rounded">
+      </div>
+      <div class="col-lg-6">
+        <h2 class="fw-bold mb-4">Collect Ideas</h2>
+        <p class="text-muted mb-3">Etiam adipiscing tincidunt elit convallis felis suscipit ut. Phasellus
+          rhoncus eu tincidunt auctor nullam. Etiam porta sem malesuada magna mollis euismod. Vivamus
+          sagittis lacus vel augue laoreet rutrum faucibus dolor auctor. Praesent commodo cursus magna,
+          vel scelerisque nisl consectetur et. Integer posuere erat a ante venenatis dapibus posuere velit
+          aliquet.</p>
+        <p class="text-muted mb-4">Nulla vitae elit libero, a pharetra augue. Donec id elit non mi porta
+          gravida at eget metus. Fusce dapibus, tellus ac cursus commodo, tortor mauris condimentum nibh,
+          ut fermentum massa justo sit amet risus.</p>
+        <button class="btn btn-pink rounded-pill px-4">Learn More</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="stats bg-light py-5">
+  <div class="container py-5">
+    <h2 class="text-center fw-bold mb-5">Save your time and money by choosing our professional team</h2>
+
+    <div class="row g-5 align-items-center">
+      <div class="col-lg-6">
+        <img src="2.jpg" alt="Business workspace" class="img-fluid rounded">
+      </div>
+      <div class="col-lg-6">
+        <div class="d-flex justify-content-center gap-5 mb-5 flex-wrap">
+          <div class="text-center">
+            <div class="circle-wrapper position-relative mx-auto mb-3"
+                 style="width: 140px; height: 140px;">
+              <svg width="140" height="140" viewBox="0 0 140 140">
+                <circle cx="70" cy="70" r="60" fill="none" stroke="#f0f0f0" stroke-width="10" />
+                <circle cx="70" cy="70" r="60" fill="none" stroke="#ec4899" stroke-width="10"
+                        stroke-dasharray="377" stroke-dashoffset="38" transform="rotate(-90 70 70)"
+                        class="progress-circle" />
+              </svg>
+              <div class="position-absolute top-50 start-50 translate-middle">
+                <div class="fs-2 fw-bold text-pink">97%</div>
+              </div>
+            </div>
+            <h5 class="fw-semibold mb-2">Customer Satisfaction</h5>
+            <p class="text-muted small">Aenean eu leo quam ornare curabitur blandit tempus.</p>
+          </div>
+
+          <div class="text-center">
+            <div class="circle-wrapper position-relative mx-auto mb-3"
+                 style="width: 140px; height: 140px;">
+              <svg width="140" height="140" viewBox="0 0 140 140">
+                <circle cx="70" cy="70" r="60" fill="none" stroke="#f0f0f0" stroke-width="10" />
+                <circle cx="70" cy="70" r="60" fill="none" stroke="#9333ea" stroke-width="10"
+                        stroke-dasharray="377" stroke-dashoffset="94" transform="rotate(-90 70 70)"
+                        class="progress-circle" />
+              </svg>
+              <div class="position-absolute top-50 start-50 translate-middle">
+                <div class="fs-2 fw-bold text-purple">4x</div>
+              </div>
+            </div>
+            <h5 class="fw-semibold mb-2">New Visitors</h5>
+            <p class="text-muted small">Aenean eu leo quam ornare curabitur blandit tempus.</p>
+          </div>
+        </div>
+
+        <div class="text-center">
+          <p class="text-muted mb-4">Vivamus sagittis lacus vel augue laoreet rutrum faucibus dolor
+            auctor. Vestibulum id ligula porta felis euismod semper. Cras justo odio consectetur
+            adipiscing dapibus.</p>
+          <button class="btn btn-purple rounded-pill px-4">Learn More</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="projects py-5">
+  <div class="container py-5">
+    <h2 class="text-center fw-bold mb-5">Check out some of our awesome projects with creative ideas and great
+      design</h2>
+
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="project-card">
+          <div class="project-image mb-3 overflow-hidden rounded">
+            <img src="3.jpg" alt="Print Design Project" class="img-fluid">
+          </div>
+          <p class="text-muted small mb-1">Print Design</p>
+          <h5 class="fw-semibold">Cras Fermentum Sem</h5>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="project-card">
+          <div class="project-image mb-3 overflow-hidden rounded">
+            <img src="4.jpg" alt="Stationary Project" class="img-fluid">
+          </div>
+          <p class="text-muted small mb-1">Stationary</p>
+          <h5 class="fw-semibold">Mollis Ipsum Mattis</h5>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="project-card">
+          <div class="project-image mb-3 overflow-hidden rounded">
+            <img src="5.jpg" alt="Product Design Project" class="img-fluid">
+          </div>
+          <p class="text-muted small mb-1">Product Design</p>
+          <h5 class="fw-semibold">Ipsum Ultricies Cursus</h5>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="solutions bg-light py-5">
+  <div class="container py-5">
+    <div class="row g-5 align-items-center">
+      <div class="col-lg-6">
+        <div class="row g-2">
+          <div class="col-6">
+            <img src="6.jpg" alt="Team collaboration" class="img-fluid rounded"
+                 style="height: 400px; object-fit: cover;">
+          </div>
+          <div class="col-6">
+            <div class="row g-2">
+              <div class="col-12">
+                <img src="7.jpg" alt="Business meeting" class="img-fluid rounded"
+                     style="height: 195px; object-fit: cover;">
+              </div>
+              <div class="col-12">
+                <img src="8.jpg" alt="Professional discussion" class="img-fluid rounded"
+                     style="height: 195px; object-fit: cover;">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-6">
+        <h2 class="fw-bold mb-4">We bring solutions to make life easier for our customers</h2>
+
+        <div class="row g-4">
+          <div class="col-sm-6">
+            <div class="d-flex align-items-start gap-3">
+              <div class="icon-circle-sm bg-pink-light text-pink flex-shrink-0">
+                <i class="bi bi-people"></i>
+              </div>
+              <div>
+                <h6 class="fw-semibold mb-1">Community</h6>
+                <p class="text-muted small mb-0">Aenean lacinia bibendum nulla sed consectetur.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6">
+            <div class="d-flex align-items-start gap-3">
+              <div class="icon-circle-sm bg-purple-light text-purple flex-shrink-0">
+                <i class="bi bi-bullseye"></i>
+              </div>
+              <div>
+                <h6 class="fw-semibold mb-1">Precise Targeting</h6>
+                <p class="text-muted small mb-0">Aenean lacinia bibendum nulla sed consectetur.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6">
+            <div class="d-flex align-items-start gap-3">
+              <div class="icon-circle-sm bg-green-light text-green flex-shrink-0">
+                <i class="bi bi-piggy-bank"></i>
+              </div>
+              <div>
+                <h6 class="fw-semibold mb-1">Save Money</h6>
+                <p class="text-muted small mb-0">Aenean lacinia bibendum nulla sed consectetur.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6">
+            <div class="d-flex align-items-start gap-3">
+              <div class="icon-circle-sm bg-yellow-light text-yellow flex-shrink-0">
+                <i class="bi bi-clock"></i>
+              </div>
+              <div>
+                <h6 class="fw-semibold mb-1">Save Time</h6>
+                <p class="text-muted small mb-0">Aenean lacinia bibendum nulla sed consectetur.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="cta gradient-bg text-white text-center py-5">
+  <div class="container py-5">
+    <div class="row justify-content-center">
+      <div class="col-lg-8">
+        <h2 class="fw-bold mb-4">We are trusted by over 5000+ clients. Join them now and grow your business.
+        </h2>
+        <button class="btn btn-light btn-lg rounded-pill px-5">Get Started</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<footer class="footer bg-dark text-light py-5">
+  <div class="container py-4">
+    <div class="row g-4">
+      <div class="col-lg-3">
+        <h5 class="fw-bold mb-3">Sandbox</h5>
+        <p class="text-muted small mb-3">© 2025 Sandbox.<br>All rights reserved.</p>
+        <div class="d-flex gap-2">
+          <a href="#" class="btn btn-sm btn-secondary rounded-circle"
+             style="width: 36px; height: 36px; padding: 0; display: flex; align-items: center; justify-content: center;">
+            <i class="bi bi-twitter"></i>
+          </a>
+          <a href="#" class="btn btn-sm btn-secondary rounded-circle"
+             style="width: 36px; height: 36px; padding: 0; display: flex; align-items: center; justify-content: center;">
+            <i class="bi bi-facebook"></i>
+          </a>
+          <a href="#" class="btn btn-sm btn-secondary rounded-circle"
+             style="width: 36px; height: 36px; padding: 0; display: flex; align-items: center; justify-content: center;">
+            <i class="bi bi-instagram"></i>
+          </a>
+          <a href="#" class="btn btn-sm btn-secondary rounded-circle"
+             style="width: 36px; height: 36px; padding: 0; display: flex; align-items: center; justify-content: center;">
+            <i class="bi bi-youtube"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="col-lg-2 col-md-4">
+        <h6 class="fw-semibold mb-3">Get Started</h6>
+        <ul class="list-unstyled">
+          <li class="mb-2"><a href="#" class="text-muted text-decoration-none small">Getting Started</a>
+          </li>
+          <li class="mb-2"><a href="#" class="text-muted text-decoration-none small">Market Guide</a></li>
+          <li class="mb-2"><a href="#" class="text-muted text-decoration-none small">Resources</a></li>
+          <li class="mb-2"><a href="#" class="text-muted text-decoration-none small">Our Community</a>
+          </li>
+        </ul>
+      </div>
+
+      <div class="col-lg-2 col-md-4">
+        <h6 class="fw-semibold mb-3">Learn More</h6>
+        <ul class="list-unstyled">
+          <li class="mb-2"><a href="#" class="text-muted text-decoration-none small">About Us</a></li>
+          <li class="mb-2"><a href="#" class="text-muted text-decoration-none small">Our Story</a></li>
+          <li class="mb-2"><a href="#" class="text-muted text-decoration-none small">Projects</a></li>
+          <li class="mb-2"><a href="#" class="text-muted text-decoration-none small">Terms of Use</a></li>
+          <li class="mb-2"><a href="#" class="text-muted text-decoration-none small">Privacy Policy</a>
+          </li>
+        </ul>
+      </div>
+
+      <div class="col-lg-5 col-md-4">
+        <h6 class="fw-semibold mb-3">Our Newsletter</h6>
+        <p class="text-muted small mb-3">Subscribe to our newsletter to get our news & deals delivered to
+          you.</p>
+        <form class="d-flex gap-2" id="newsletterForm">
+          <input type="email" class="form-control form-control-sm bg-secondary border-0 text-light"
+                 placeholder="Email Address" required>
+          <button type="submit" class="btn btn-purple btn-sm">
+            <i class="bi bi-send"></i>
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+</footer>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<script src="js.js"></script>
+
+</html>
